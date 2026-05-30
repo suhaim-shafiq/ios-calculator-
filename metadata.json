@@ -1,0 +1,6 @@
+{
+  "name": "iOS Calculator",
+  "description": "A high-fidelity, responsive iOS-style calculator with a history drawer, realistic tactile button animations, audio tick feedback, and physical keyboard support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
